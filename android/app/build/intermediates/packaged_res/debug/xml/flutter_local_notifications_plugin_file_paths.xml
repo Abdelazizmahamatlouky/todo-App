@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="flutter_local_notifications_files" path="flutter_local_notifications/" />
+    <cache-path name="flutter_local_notifications_cache" path="flutter_local_notifications/" />
+    <external-files-path name="flutter_local_notifications_external_files" path="flutter_local_notifications/" />
+    <external-cache-path name="flutter_local_notifications_external_cache" path="flutter_local_notifications/" />
+</paths>

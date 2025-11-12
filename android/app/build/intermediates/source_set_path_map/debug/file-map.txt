@@ -1,0 +1,56 @@
+com.example.todo_app-media-1.1.0-0 C:\Users\abdel\.gradle\caches\8.10.2\transforms\01e9fe5e287b685ebaee7cafa3d74c40\transformed\media-1.1.0\res
+com.example.todo_app-lifecycle-viewmodel-2.7.0-1 C:\Users\abdel\.gradle\caches\8.10.2\transforms\02935fcb298c67ea9d2680c989c1f31a\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.todo_app-lifecycle-livedata-2.7.0-2 C:\Users\abdel\.gradle\caches\8.10.2\transforms\0de1fef23874ebc60d8410c19ac9cffe\transformed\lifecycle-livedata-2.7.0\res
+com.example.todo_app-slidingpanelayout-1.2.0-3 C:\Users\abdel\.gradle\caches\8.10.2\transforms\24069fb212ebe6c1658a1b8b144be204\transformed\slidingpanelayout-1.2.0\res
+com.example.todo_app-jetified-startup-runtime-1.1.1-4 C:\Users\abdel\.gradle\caches\8.10.2\transforms\26286c17d4f6ac30b6e30f8fa89e9df4\transformed\jetified-startup-runtime-1.1.1\res
+com.example.todo_app-jetified-window-1.2.0-5 C:\Users\abdel\.gradle\caches\8.10.2\transforms\28ec886aa6e90986b76bc744000d4405\transformed\jetified-window-1.2.0\res
+com.example.todo_app-constraintlayout-2.0.1-6 C:\Users\abdel\.gradle\caches\8.10.2\transforms\31deb4a20a1f8760b36cea4d4ed1b1aa\transformed\constraintlayout-2.0.1\res
+com.example.todo_app-material-1.7.0-7 C:\Users\abdel\.gradle\caches\8.10.2\transforms\33dde8c4db42fa0bfabc9a2d72e738f0\transformed\material-1.7.0\res
+com.example.todo_app-jetified-activity-ktx-1.8.1-8 C:\Users\abdel\.gradle\caches\8.10.2\transforms\38a19fa13dc53468cc95a7505adf17a4\transformed\jetified-activity-ktx-1.8.1\res
+com.example.todo_app-jetified-lifecycle-viewmodel-savedstate-2.7.0-9 C:\Users\abdel\.gradle\caches\8.10.2\transforms\40acc3048b6de29135b2c5232ca244bf\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.todo_app-jetified-activity-1.8.1-10 C:\Users\abdel\.gradle\caches\8.10.2\transforms\4e5359462b8c0714133a54d95a13b039\transformed\jetified-activity-1.8.1\res
+com.example.todo_app-jetified-datastore-preferences-release-11 C:\Users\abdel\.gradle\caches\8.10.2\transforms\562453d15786be08c1779012650cccce\transformed\jetified-datastore-preferences-release\res
+com.example.todo_app-jetified-core-1.0.0-12 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5629771c3091996f6375aeb8427df6f6\transformed\jetified-core-1.0.0\res
+com.example.todo_app-jetified-emoji2-1.2.0-13 C:\Users\abdel\.gradle\caches\8.10.2\transforms\568831de85cc35c736ef54a38703d714\transformed\jetified-emoji2-1.2.0\res
+com.example.todo_app-jetified-viewpager2-1.0.0-14 C:\Users\abdel\.gradle\caches\8.10.2\transforms\56c2cf0946fb1d9043379840b2db7e68\transformed\jetified-viewpager2-1.0.0\res
+com.example.todo_app-appcompat-1.5.0-15 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5767c09ed773765ed308680e6d8fc080\transformed\appcompat-1.5.0\res
+com.example.todo_app-core-runtime-2.2.0-16 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5a1fbdcec5ad6dbeb3eeaffed3e746f4\transformed\core-runtime-2.2.0\res
+com.example.todo_app-jetified-datastore-preferences-core-release-17 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5a700bcb0e12b93eae9f1308623428fd\transformed\jetified-datastore-preferences-core-release\res
+com.example.todo_app-drawerlayout-1.1.1-18 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5aa7207b83dba8b9ec128b6485435c49\transformed\drawerlayout-1.1.1\res
+com.example.todo_app-jetified-appcompat-resources-1.5.0-19 C:\Users\abdel\.gradle\caches\8.10.2\transforms\5d79afaa6689975956ef0dd4cf634725\transformed\jetified-appcompat-resources-1.5.0\res
+com.example.todo_app-jetified-profileinstaller-1.3.1-20 C:\Users\abdel\.gradle\caches\8.10.2\transforms\63f21a00607094cc2dff5e5e786a3b99\transformed\jetified-profileinstaller-1.3.1\res
+com.example.todo_app-jetified-tracing-1.2.0-21 C:\Users\abdel\.gradle\caches\8.10.2\transforms\6aa13e420f79235e0e0816854e750f94\transformed\jetified-tracing-1.2.0\res
+com.example.todo_app-coordinatorlayout-1.1.0-22 C:\Users\abdel\.gradle\caches\8.10.2\transforms\77db1e0ef0ba9461228ed5d80abe99f3\transformed\coordinatorlayout-1.1.0\res
+com.example.todo_app-lifecycle-livedata-core-2.7.0-23 C:\Users\abdel\.gradle\caches\8.10.2\transforms\7953a2a3fdd43c43bbc2a721716a0706\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.todo_app-cardview-1.0.0-24 C:\Users\abdel\.gradle\caches\8.10.2\transforms\7aa59616630e9af1ca7928b5bf8988f6\transformed\cardview-1.0.0\res
+com.example.todo_app-preference-1.2.1-25 C:\Users\abdel\.gradle\caches\8.10.2\transforms\7c3b4d9586278bdbe538cb3409ed6577\transformed\preference-1.2.1\res
+com.example.todo_app-jetified-datastore-release-26 C:\Users\abdel\.gradle\caches\8.10.2\transforms\855767ef3c42e95c6bba19a7835cec2a\transformed\jetified-datastore-release\res
+com.example.todo_app-jetified-datastore-core-release-27 C:\Users\abdel\.gradle\caches\8.10.2\transforms\87a7d77375ce40463eb987718cec6f2e\transformed\jetified-datastore-core-release\res
+com.example.todo_app-jetified-core-ktx-1.13.1-28 C:\Users\abdel\.gradle\caches\8.10.2\transforms\9a14034cdd0ffd64c64d271b162172b8\transformed\jetified-core-ktx-1.13.1\res
+com.example.todo_app-jetified-savedstate-1.2.1-29 C:\Users\abdel\.gradle\caches\8.10.2\transforms\a10d71c2a0755116e209bf986ca3f59f\transformed\jetified-savedstate-1.2.1\res
+com.example.todo_app-core-1.13.1-30 C:\Users\abdel\.gradle\caches\8.10.2\transforms\a18b8ceba036f790e1843322b909238f\transformed\core-1.13.1\res
+com.example.todo_app-jetified-annotation-experimental-1.4.0-31 C:\Users\abdel\.gradle\caches\8.10.2\transforms\a21c86b2a2a25df559bc8fc5f9686d16\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.todo_app-jetified-lifecycle-process-2.7.0-32 C:\Users\abdel\.gradle\caches\8.10.2\transforms\b58a80ab25ccd50dd0caa0386c33d8a9\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.todo_app-jetified-lifecycle-runtime-ktx-2.7.0-33 C:\Users\abdel\.gradle\caches\8.10.2\transforms\b711db65fb9915f14c87293c842137b8\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.example.todo_app-recyclerview-1.1.0-34 C:\Users\abdel\.gradle\caches\8.10.2\transforms\c2189c39636e85647498ee4c44c23b91\transformed\recyclerview-1.1.0\res
+com.example.todo_app-jetified-lifecycle-livedata-core-ktx-2.7.0-35 C:\Users\abdel\.gradle\caches\8.10.2\transforms\c4209d8b9bee6b10a51ea8067800789b\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.todo_app-lifecycle-runtime-2.7.0-36 C:\Users\abdel\.gradle\caches\8.10.2\transforms\c9e8368163eeda8d1a2c8fbc4bcdac0f\transformed\lifecycle-runtime-2.7.0\res
+com.example.todo_app-jetified-savedstate-ktx-1.2.1-37 C:\Users\abdel\.gradle\caches\8.10.2\transforms\cc9453a40f3b55caae4c8b1758f99c51\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.todo_app-transition-1.4.1-38 C:\Users\abdel\.gradle\caches\8.10.2\transforms\ce2b3898d452079681496e9fbe1ff671\transformed\transition-1.4.1\res
+com.example.todo_app-jetified-window-java-1.2.0-39 C:\Users\abdel\.gradle\caches\8.10.2\transforms\d6fa1afdcfb59055bba6674d45247c60\transformed\jetified-window-java-1.2.0\res
+com.example.todo_app-jetified-fragment-ktx-1.7.1-40 C:\Users\abdel\.gradle\caches\8.10.2\transforms\dd37589df521c0499164fa88e71d82a0\transformed\jetified-fragment-ktx-1.7.1\res
+com.example.todo_app-fragment-1.7.1-41 C:\Users\abdel\.gradle\caches\8.10.2\transforms\dd80b0a2e3ca00f6bb99a15685cad262\transformed\fragment-1.7.1\res
+com.example.todo_app-jetified-lifecycle-viewmodel-ktx-2.7.0-42 C:\Users\abdel\.gradle\caches\8.10.2\transforms\f282c79b78b588dd0283a0d9f78484dd\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.example.todo_app-jetified-emoji2-views-helper-1.2.0-43 C:\Users\abdel\.gradle\caches\8.10.2\transforms\fc6e97c1f19d69d61dbf80cb52b68b4a\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.todo_app-packaged_res-44 C:\Users\abdel\AppData\Local\Pub\Cache\hosted\pub.dev\dynamic_color-1.8.1\android\build\intermediates\packaged_res\debug
+com.example.todo_app-packaged_res-45 C:\Users\abdel\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-18.0.1\android\build\intermediates\packaged_res\debug
+com.example.todo_app-packaged_res-46 C:\Users\abdel\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.19\android\build\intermediates\packaged_res\debug
+com.example.todo_app-packaged_res-47 C:\Users\abdel\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.13\android\build\intermediates\packaged_res\debug
+com.example.todo_app-packaged_res-48 C:\Users\abdel\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.1\android\build\intermediates\packaged_res\debug
+com.example.todo_app-pngs-49 D:\Todo App\android\app\build\generated\res\pngs\debug
+com.example.todo_app-resValues-50 D:\Todo App\android\app\build\generated\res\resValues\debug
+com.example.todo_app-packageDebugResources-51 D:\Todo App\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.todo_app-packageDebugResources-52 D:\Todo App\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.todo_app-merged_res-53 D:\Todo App\android\app\build\intermediates\merged_res\debug
+com.example.todo_app-debug-54 D:\Todo App\android\app\src\debug\res
+com.example.todo_app-main-55 D:\Todo App\android\app\src\main\res

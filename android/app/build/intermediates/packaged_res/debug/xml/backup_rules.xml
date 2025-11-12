@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Inclure les fichiers de base de données Hive -->
+    <include domain="file" path="databases/"/>
+    <include domain="file" path="files/"/>
+    <include domain="sharedpref" path="."/>
+
+    <!-- Exclure les fichiers temporaires -->
+    <exclude domain="file" path="temp/"/>
+    <exclude domain="file" path="cache/"/>
+    <exclude domain="file" path="no_backup/"/>
+    <exclude domain="database" path="google_app_measurement.db"/>
+</full-backup-content>
